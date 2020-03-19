@@ -6,4 +6,4 @@
 * Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann
   * það lætur mann skrifa inn á skjainn
 * Hvað er hægt að birta marga stafi í LCD1602
- * það er bara hægt að birta 16 letur annars fer þetta bara úr skjáinn
+  * það er bara hægt að birta 16 letur annars fer þetta bara úr skjáinn
