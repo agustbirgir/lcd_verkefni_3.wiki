@@ -4,5 +4,6 @@
 ## tengla á kóðaskrár sem þú notar í verklegum verkefnum [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/k%C3%B3%C3%B0inn)
 kóðinn er breyttur þannig maður getur haft nafn að ofan og dagsetning að neðan
 # DC motor og Transistors
-## svör við spurn. [Hér]
+## 1. svör við spurn. [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/DC-motor-og-Transistors-sv%C3%B6r)
+## 3. svör við spurn. [Hér]
  
