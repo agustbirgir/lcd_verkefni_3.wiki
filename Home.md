@@ -10,4 +10,5 @@ kóðinn er breyttur þannig maður getur haft nafn að ofan og dagsetning að n
 # dc motor og H-bridge
 ## 1. [Hér](https://github.com/agustbirgir/lcd_verkefni_3/blob/master/Daring%20Fulffy.png) er mynd af verkefni frá Tinkercad. [Hér](https://youtu.be/Nnjs1GCzRFs) er link af myndband sem verklegt
 ## 2. svör við spurn [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/dc-motor-og-h-bridge)
+## 3. mismunandi motorar [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/margar-mmotorar)
  
