@@ -7,4 +7,6 @@ kóðinn er breyttur þannig maður getur haft nafn að ofan og dagsetning að n
 ## 1. svör við spurn. [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/DC-motor-og-Transistors-sv%C3%B6r)
 ## 2. myndband af verkefni [Hér](https://youtu.be/DpP54rw9kLE)
 ## 3. svör við spurn. [Hér](https://github.com/agustbirgir/lcd_verkefni_3/wiki/3.-sv%C3%B6r-vi%C3%B0-spurn)
+#dc motor og H-bridge
+## 1. svör við spurn [Hér]
  
